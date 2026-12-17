@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011114-AAC5-LargestSumOfTwoSquaresGapsHaveLogarithmicThreeHalvesOrder",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "2a57aa2bc6b4d432090938b0e9d94a6ccb3013774c9a184e38a9bd8ea23b2964",
+      "source": {
+        "revision": "089d4d1db8bfe04ea35eaf7706ea175d9b17e7f3",
+        "path": "README.md",
+        "sha256": "581965f17298fe12bddbba2df80aaf0e9058f535a17bcf3381c09be755bf1119",
+        "authors": [
+          "Alexander B. Kalmynin",
+          "Sergei V. Konyagin"
+        ],
+        "locator": "Remark 1, final sentence, PDF p. 5. Section 1, PDF p. 1, defines the maximum over gaps whose right endpoints lie at or below the cutoff and states Theorem 1.",
+        "prior_credit": "Kalmynin and Konyagin report this two-sided prediction from unspecified models. Their Theorem 1 gives a logarithmic lower bound. Theorem 1.3 of Ding, Li and Zhang’s 2026 preprint concerns empty intervals at fixed multiples of the square root of the logarithm and counts their integer endpoints."
+      },
+      "reading": {
+        "en": {
+          "statement": "Do the largest gaps satisfy $g(X)\\asymp(\\log X)^{3/2}$ as $X\\to\\infty$, as predicted by the models mentioned in Remark 1? Equivalently, do there exist real constants $c,C>0$ and $X_0\\ge2$ such that every real $X\\ge X_0$ satisfies $c(\\log X)^{3/2}\\le g(X)\\le C(\\log X)^{3/2}$?",
+          "title": "The predicted logarithm-to-the-three-halves order of the largest gaps between sums of two squares",
+          "value": "The target pairs a uniform upper bound for the eligible gaps with a lower-bound witness for each sufficiently large cutoff."
+        },
+        "zh": {
+          "statement": "注 1 所述模型预测，当 $X\\to\\infty$ 时，$g(X)\\asymp(\\log X)^{3/2}$。这个预测是否成立？等价地，是否存在实常数 $c,C>0$ 和 $X_0\\ge2$，使每个实数 $X\\ge X_0$ 都满足 $c(\\log X)^{3/2}\\le g(X)\\le C(\\log X)^{3/2}$？",
+          "title": "两平方和数最大间隔为对数二分之三次幂量级的预测",
+          "value": "冻结目标同时要求所有符合截断条件的间隔满足统一上界，并要求每个充分大的截断值下都有间隔达到所述下界。"
+        }
+      }
+    }
+  }
 }
